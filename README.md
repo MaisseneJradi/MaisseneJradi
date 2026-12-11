@@ -16,7 +16,7 @@ I build AI systems that stay **reliable and auditable** in production, not just 
  
 | Project | What it does | Stack |
 |:---:|---|---|
-| [**LedgerMind**](https://github.com/MaisseneJradi/LedgerMind.git)) | Multi-agent GenAI tax & accounting assistant: legal RAG, document analysis agent (OCR, classification, duplicate detection, human-in-the-loop) and a deterministic tax engine isolated from the LLM *(team project, Talan)* | Python · FastAPI · LangGraph · Mistral · MongoDB · MCP · React |
+| [**LedgerMind**](https://github.com/MaisseneJradi/LedgerMind.git) | Multi-agent GenAI tax & accounting assistant: legal RAG, document analysis agent (OCR, classification, duplicate detection, human-in-the-loop) and a deterministic tax engine isolated from the LLM *(team project, Talan)* | Python · FastAPI · LangGraph · Mistral · MongoDB · MCP · React |
 | [**AgrIA**](https://github.com/MaisseneJradi/AgrIA) | Agentic AI that diagnoses plant diseases from leaf images and recommends the right treatment | Python · PyTorch · CLIP · SigLIP · Qwen-VL · LLM agents |
 | [**KidAI**](https://github.com/MaisseneJradi/KidAI) | Age-adapted AI assistant for children under parental control: RAG on school curricula, custom guardrails, evaluation benchmark, RL and MLOps | Python · Ollama · Qdrant · RAG · RL · React · MLOps |
  
